@@ -36,7 +36,7 @@
     "@iconify/json": "^2.2.541",
     "@openscript/unplugin-favicons": "^1.1.8",
     "@types/hast": "^3.0.5",
-    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/parser": "8.75.0",
     "astro-eslint-parser": "^3.2.0",
     "eslint": "10.16.0",
     "eslint-config-prettier": "^10.1.8",
@@ -52,5 +52,5 @@
     "unist-util-visit": "^5.1.0",
     "unplugin-icons": "^24.0.0"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.28.0"
 }
